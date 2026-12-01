@@ -1,0 +1,29 @@
+DOWNHILL ROAD KIT - CREDITS AND LICENSES
+=========================================
+
+TEXTURE (the only external asset)
+- Name:    Asphalt 02
+- Author:  Rob Tuytel
+- Source:  https://polyhaven.com/a/asphalt_02  (Poly Haven)
+- License: CC0 1.0 Universal (public domain dedication). Poly Haven states that all its assets are CC0.
+- Credit:  Not required by CC0, but recommended. Suggested line: "Asphalt 02 by Rob Tuytel, Poly Haven (CC0)".
+- Files used (1K maps, downloaded from Poly Haven's download servers):
+    Textures/asphalt_02_diff_1k.jpg     (colour)
+    Textures/asphalt_02_nor_gl_1k.jpg   (normal map, OpenGL format)
+    Textures/asphalt_02_rough_1k.jpg    (roughness)
+
+GEOMETRY AND MATERIALS
+- Road meshes, lane markings and the flat-colour materials (shoulder, white line, yellow line)
+  were created for this project in Blender. They use no external assets.
+
+CONTENTS (each piece is its own FBX)
+- Downhill_Road_2Lane.fbx          straight, 2 lanes, 9 m wide incl. shoulders, 24 m long
+- Downhill_Road_4Lane.fbx          straight, 4 lanes, 16 m wide incl. shoulders, 24 m long
+- Downhill_Curve_2Lane_45L/45R/90L/90R/180L/180R.fbx   (R = 45 / 45 / 30 / 30 / 15 / 15 m)
+- Downhill_Curve_4Lane_45L/45R/90L/90R.fbx             (R = 60 / 60 / 40 / 40 m)
+- Downhill_Road_Kit.blend          source file for editing
+
+NOTES
+- Lane width 3.5 m. Road crown: the centre line is 5 cm higher than the road edges.
+- Every piece starts at the origin and runs along +Y; a piece ends where the next one should begin.
+- FBX files do not carry the texture maps. In Unity, create a URP Lit material and assign the maps from the Textures folder.
