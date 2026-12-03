@@ -449,7 +449,7 @@ WheelCollider:
   m_Center: {x: 0, y: 0, z: 0}
   m_Radius: 0.3
   m_SuspensionSpring:
-    spring: 2000
+    spring: 6000
     damper: 500
     targetPosition: 0.5
   m_SuspensionDistance: 0.2
@@ -505,7 +505,7 @@ WheelCollider:
   m_Center: {x: 0, y: 0, z: 0}
   m_Radius: 0.3
   m_SuspensionSpring:
-    spring: 2000
+    spring: 6000
     damper: 500
     targetPosition: 0.5
   m_SuspensionDistance: 0.2
@@ -571,7 +571,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1002634740275032736, guid: 4ce17f04fb8e72c40be27863b71dedeb, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 60
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1002634740275032736, guid: 4ce17f04fb8e72c40be27863b71dedeb, type: 3}
       propertyPath: InitialModule.startLifetime.scalar
@@ -975,12 +975,12 @@ MonoBehaviour:
   downforce: 275
   centerOfMassOffset: {x: 0, y: -0.5, z: 0}
   normalRearGrip: 5
-  driftRearGrip: 2
-  driftInitiateKick: 2000
-  driftSustainForce: 0
-  driftForwardBoost: 800
+  driftRearGrip: 0.5
+  driftInitiateKick: 100
+  driftSustainForce: 200
+  driftForwardBoost: 100
   minDriftSpeed: 10
-  driftSlipThreshold: 0.55
+  driftSlipThreshold: 0.3
   rearLeftTrail: {fileID: 972176181}
   rearRightTrail: {fileID: 554745145}
   rearLeftSmoke: {fileID: 1846529038}
@@ -1020,9 +1020,9 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 758283423}
   serializedVersion: 5
-  m_Mass: 900
+  m_Mass: 850
   m_LinearDamping: 0.95
-  m_AngularDamping: 2.5
+  m_AngularDamping: 2.6
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -1201,7 +1201,7 @@ WheelCollider:
   m_Center: {x: 0, y: 0, z: 0}
   m_Radius: 0.3
   m_SuspensionSpring:
-    spring: 2000
+    spring: 6000
     damper: 500
     targetPosition: 0.5
   m_SuspensionDistance: 0.2
@@ -1257,7 +1257,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1002634740275032736, guid: 4ce17f04fb8e72c40be27863b71dedeb, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 60
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1002634740275032736, guid: 4ce17f04fb8e72c40be27863b71dedeb, type: 3}
       propertyPath: InitialModule.startLifetime.scalar
@@ -1697,10 +1697,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
-  m_Height: 2
+  m_Radius: 0.35672522
+  m_Height: 1.9999998
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: -0.3498829, y: -3.264412e-17, z: -0.00000009758759}
 --- !u!23 &1435266116
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1966,7 +1966,7 @@ WheelCollider:
   m_Center: {x: 0, y: 0, z: 0}
   m_Radius: 0.3
   m_SuspensionSpring:
-    spring: 2000
+    spring: 6000
     damper: 500
     targetPosition: 0.5
   m_SuspensionDistance: 0.2
