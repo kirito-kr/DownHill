@@ -6,7 +6,7 @@ public class MainMenuController : MonoBehaviour
     public void PlayGame()
     {
         // Loads the next scene in the Build Settings list (Index 1)
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        SceneManager.LoadScene("GameScene");
     }
 
     public void QuitGame()
