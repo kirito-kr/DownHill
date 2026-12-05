@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using TMPro; // Required for TextMeshPro Dropdowns
 
 public class SettingsMenu : MonoBehaviour
@@ -54,5 +55,11 @@ public class SettingsMenu : MonoBehaviour
     public void SetVolume(float volume)
     {
         AudioListener.volume = volume;
+    }
+
+    // select car / go garage
+    public void OpenGarage()
+    {
+        SceneManager.LoadScene("GarageScene", LoadSceneMode.Single);
     }
 }
